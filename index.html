@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Travel Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Travel Destinations</h1>
+        
+        <div class="controls">
+            <button id="load-btn">Load Destinations</button>
+            <button id="filter-europe">Europe Only</button>
+            <button id="filter-asia">Asia Only</button>
+            <button id="show-all">Show All</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            Loading... Please wait ⏳
+        </div>
+        
+        <div id="destinations" class="destinations">
+            <!-- Content will be added by JavaScript -->
+            <p>Click "Load Destinations" to see places!</p>
+        </div>
+        
+        <div class="info">
+            <p>Total destinations: <span id="count">0</span></p>
+            <p>Last updated: <span id="time">Not loaded yet</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
